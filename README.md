@@ -13,6 +13,7 @@ irm https://raw.githubusercontent.com/deskworkspace/claude-bootstrap/main/instal
 ```
 Abre **PowerShell** (menú Inicio → escribe PowerShell) y pégalo. Usa winget; puede pedir permiso de administrador para instalar Git y Node.
 
-## En los dos casos Te pedirá dos cosas: autorizar GitHub (cuenta deskworkspace) en el navegador y, al final, iniciar sesión en Claude dentro de VS Code.
+## En los dos casos
+Te pedirá dos cosas: autorizar GitHub (cuenta deskworkspace) en el navegador y, al final, iniciar sesión en Claude dentro de VS Code.
 
 Este repositorio es público y **no contiene secretos**: solo descarga herramientas oficiales (VS Code, GitHub CLI) y, tras iniciar sesión, la configuración privada `deskworkspace/claude-config`.
